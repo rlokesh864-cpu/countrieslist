@@ -1,0 +1,24 @@
+*{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.mybox{
+  border:1px solid;
+  padding:10px;
+  margin:10px;
+}
+#countries{
+  display:flex;
+  flex-wrap:wrap;
+  text-align: center;
+  justify-content: space-between;
+}
+#countries li{
+  width: 200px;
+  list-style: none;
+  border: 1px solid lightgray;
+  margin: 5px;
+  box-shadow: 2px 2px 2px 2px;
+}
+#countries img{
+  width: 100%;
+}
